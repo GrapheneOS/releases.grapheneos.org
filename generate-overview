@@ -2,7 +2,7 @@
 
 import json
 
-devices = "rango", "mustang", "blazer", "frankel", "comet", "komodo", "caiman", "tokay", "akita", "husky", "shiba", "felix", "tangorpro", "lynx", "cheetah", "panther", "bluejay", "raven", "oriole"
+devices = "yogi", "kodiak", "grizzly", "cubs", "rango", "mustang", "blazer", "frankel", "comet", "komodo", "caiman", "tokay", "akita", "husky", "shiba", "felix", "tangorpro", "lynx", "cheetah", "panther", "bluejay", "raven", "oriole"
 channels = "stable", "beta", "alpha"
 
 releases = {}
