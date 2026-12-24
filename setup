@@ -1,5 +1,8 @@
 #!/bin/bash
 
+set -o errexit -o nounset -o pipefail
+shopt -s inherit_errexit
+
 python3 -m venv --clear venv
 source venv/bin/activate
 pip install --require-hashes --only-binary :all: -r requirements.txt
